@@ -6,14 +6,14 @@ Welcome to the shore-app-demo wiki!
 
 ## Data Model
 
-![Data Model](https://github.com/pranto157/shore-app-demo/blob/main/docs/ShoreApp.png)
+![Data Model](https://github.com/pranto157/Pink/blob/master/ShoreApp.png)
 1. User ---> Subscription  [ One to Many ]
 2. Subscription <----> Products [Many to Many]
 
 
 ## Overview
 
-![Overview](https://github.com/pranto157/shore-app-demo/blob/main/docs/dfd.png)
+![Overview](https://github.com/pranto157/Pink/blob/master/dfd.png)
 
 ### Summary:
  - The entire app has been built by using Flask Microframework. It provides simplicity, flexibility and fine-grained control. It is opinionated (it lets you decide how you want to implement things). And React has used for frontend.
@@ -37,15 +37,15 @@ if a network bound task is added to the queue, this worker might consume it. And
 
 ## Demo
 
-![](https://github.com/pranto157/shore-app-demo/blob/main/docs/shore-email1.png)
+![](https://github.com/pranto157/Pink/blob/master/shore-email1.png)
 
 And ..
 
-![](https://github.com/pranto157/shore-app-demo/blob/main/docs/e1.png)
+![](https://github.com/pranto157/Pink/blob/master/e1.png)
 
 And more ..
 
-![](https://github.com/pranto157/shore-app-demo/blob/main/docs/e2.png)
+![](https://github.com/pranto157/Pink/blob/master/e2.png)
 
 
 
