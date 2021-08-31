@@ -23,6 +23,7 @@ Welcome to the shore-app-demo wiki!
     - The second worker will check first when the last time the app has sent an alert for each subscription, if it expired [according to interval](https://github.com/pranto157/shore-app-demo/blob/main/shore_app/models/subscription.py#L33-L38), then it will move forward to get product insight data. 
     - As we need to calculate some insights such as, min price, decreased product price or unchange product thats why we need to keep all the ebay results on our side. And based on stored data we are calculating the [insights](https://github.com/pranto157/shore-app-demo/blob/86467396543e362e44f19e624b996f42f599934e/shore_app/models/product.py#L87-L100). 
     - After collecting all the information the system is ready to send an alert. 
+    - Try to write few tests, the sent email alert interval check with different combination can be found [here](https://github.com/pranto157/shore-app-demo/blob/main/tests/test_email_alert.py)
 
 ## Note:
 
