@@ -9,7 +9,7 @@ Welcome to the shore-app-demo wiki!
 ![Data Model](https://github.com/pranto157/Pink/blob/master/ShoreApp.png)
 1. User ---> Subscription  [ One to Many ]
 2. Subscription <----> Products [Many to Many]
-
+Here is [Model](https://github.com/pranto157/shore-app-demo/tree/main/shore_app/models) in codebase. 
 
 ## Overview
 
