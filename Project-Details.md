@@ -35,6 +35,70 @@ if a network bound task is added to the queue, this worker might consume it. And
 
 * The ReactApp frontend needs a lot of improvement. I usually have never worked before, so most of the things I try to search and learn from google. And found this [link](http://allynh.com/blog/adding-a-react-frontend-to-your-flask-project/) which helped me to build a single page app with Flask.
 
+## Structure
+
+```
+├── shore_app
+│   ├── api
+│   │   ├── ebay.py
+│   │   ├── __init__.py
+│   │   ├── subscription.py
+│   │   ├── users.py
+│   │   └── views.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── product.py
+│   │   ├── subscription.py
+│   │   └── user.py
+│   ├── static
+│   │   ├── scripts
+│   │   │   ├── components
+│   │   │   │   ├── AddSubscription.js
+│   │   │   │   ├── AddUser.js
+│   │   │   │   ├── Api.js
+│   │   │   │   ├── EditSubscription.js
+│   │   │   │   ├── EditUser.js
+│   │   │   │   ├── Header.js
+│   │   │   │   ├── SubscriptionForm.js
+│   │   │   │   ├── SubscriptionList.js
+│   │   │   │   ├── UserDropDown.js
+│   │   │   │   ├── UserForm.js
+│   │   │   │   └── UserList.js
+│   │   │   ├── router
+│   │   │   │   └── AppRouter.js
+│   │   │   └── index.js
+│   │   ├── package.json
+│   │   ├── package-lock.json
+│   │   └── webpack.config.js
+│   ├── templates
+│   │   ├── base.html
+│   │   └── email.html
+│   ├── app.py
+│   ├── config.py
+│   ├── extensions.py
+│   ├── __init__.py
+│   ├── tasks.py
+│   └── utils.py
+├── sql
+│   └── init.sql
+├── tests
+│   ├── data
+│   │   └── ebay_response.json
+│   ├── base.py
+│   ├── __init__.py
+│   ├── test_ebay.py
+│   ├── test_email_alert.py
+│   ├── test_sub_res.py
+│   └── test_user_res.py
+├── create_database.py
+├── docker-compose.yaml
+├── Dockerfile
+├── README.md
+├── requirements.txt
+├── runner.sh
+└── setup.py
+```
+
 ## Demo
 
 ![](https://github.com/pranto157/Pink/blob/master/shore-email1.png)
